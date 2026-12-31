@@ -1,0 +1,5 @@
+node_modules/
+game/dist/
+Last Patient.html
+*.log
+.DS_Store
